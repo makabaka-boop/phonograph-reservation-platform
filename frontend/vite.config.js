@@ -17,5 +17,13 @@ export default defineConfig({
         changeOrigin: true
       }
     }
+  },
+  test: {
+    environment: 'jsdom',
+    globals: true,
+    coverage: {
+      provider: 'v8'
+    },
+    setupFiles: ['./tests/setup.js']
   }
 })
