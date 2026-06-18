@@ -17,5 +17,11 @@ export default defineConfig({
         changeOrigin: true
       }
     }
+  },
+  test: {
+    globals: true,
+    environment: 'jsdom',
+    setupFiles: ['./src/tests/setup.js'],
+    include: ['src/tests/**/*.{test,spec}.{js,jsx,ts,tsx}']
   }
 })
